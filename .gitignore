@@ -1,0 +1,14 @@
+# Arduino and Python temporary files
+.arduinoIDE/
+build/
+__pycache__/
+*.py[cod]
+
+# Local/private ROM files
+*.nes
+mario_rom.cpp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
